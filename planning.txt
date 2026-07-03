@@ -1,0 +1,30 @@
+Instead, I'd recommend building it in versions:
+
+Version 1: Data upload, profiling, and interactive EDA.
+Version 2: Feature engineering and built-in model training with metrics.
+Version 3: Explainability, report generation, and deployment.
+Version 4: Custom model support, database connectors, AI assistant, authentication, and MLOps features.
+
+----------------------------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------------------------
+One more suggestion (Industry Practice)
+
+Instead of manually maintaining requirements.txt, create a virtual environment and install packages as needed:
+
+python -m venv .venv
+
+Activate it:
+
+Windows
+
+.venv\Scripts\activate
+
+Then install the packages:
+
+pip install pandas numpy streamlit plotly matplotlib scikit-learn pyyaml sqlalchemy psycopg2-binary pymysql python-dotenv pytest
+
+Finally, generate the requirements.txt from the environment:
+
+pip freeze > requirements.txt
+
+This captures the exact versions, making the project reproducible across different machines.
